@@ -4,6 +4,13 @@ This repository contains code snippets, notebooks, and exercises for various AI 
 
 ## 📚 Available Courses
 
+### Chinese AI Models: Build, Train and Ship LLMs the DeepSeek, Qwen and Kimi Way
+A 4-week course: a modern transformer from scratch, LoRA and DPO on Qwen, GRPO with your own RL environment, then serving and benchmarking an open model with vLLM.
+
+- **Location:** `chinese-ai-models/`
+- **Status:** Prework, Weeks 1 to 4 notebooks and the capstone brief available
+- **Get Started:** See [chinese-ai-models/README.md](chinese-ai-models/README.md)
+
 ### Build Your First MCP in 3 Hours
 Build an MCP server that lets Claude or ChatGPT answer questions about a shop's sales and returns. Try the hosted copy with nothing to install, or build your own with the prompt pack.
 
@@ -70,6 +77,9 @@ Earlier bootcamp modules — RAG, ADK/LangGraph agents, eval monitoring, and mor
 ```
 AI-Internship/
 ├── README.md                         # This file
+├── chinese-ai-models/                # Chinese AI Models course (DeepSeek, Qwen, Kimi)
+│   ├── week-0-prework/ ... week-4-serving/
+│   └── capstone/
 ├── claude-agent-sdk-challenge/       # 5-day Claude Agent SDK challenge
 │   └── day-1/                        # Job-fit agent (Python with uv, plus TypeScript)
 ├── ai-engineering-bootcamp-v2/       # AI Engineering Bootcamp v2
