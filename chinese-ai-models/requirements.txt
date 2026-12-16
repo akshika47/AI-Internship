@@ -1,0 +1,14 @@
+# TAI Labs | Chinese AI Models course
+# Pinned versions verified together on Python 3.12 (macOS arm64, CPU smoke test).
+# On Colab, keep Colab's own torch; each notebook installs the rest of these pins itself.
+torch==2.15.0
+transformers==5.27.1
+peft==0.22.0
+trl==1.20.0
+datasets==5.2.0
+accelerate==1.16.0
+openai==3.71.0
+# Running notebooks locally and headless
+ipykernel==7.4.0
+nbconvert==7.18.0
+# GPU-only (week 4 serving), install on a CUDA machine: pip install vllm
